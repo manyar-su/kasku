@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/scan-receipt.ts": {
+      "maxDuration": 30
+    },
+    "api/scan-ledger.ts": {
+      "maxDuration": 30
+    },
+    "api/sheets-sync-test.ts": {
+      "maxDuration": 15
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "KASKU",
+  "description": "Aplikasi Pencatatan Kas & Hutang Warung - Catat Sekarang, Bayar Nanti.",
+  "requestFramePermissions": ["camera"]
+}
